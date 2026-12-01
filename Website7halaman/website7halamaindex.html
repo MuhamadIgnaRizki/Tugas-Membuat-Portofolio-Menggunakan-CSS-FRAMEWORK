@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Warung Nasi Syabani - Website Resmi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <div id="igna_header">
+    <h1>Warung Nasi Syabani</h1>
+    <p>Lezat, Nikmat, dan Halal</p>
+    </div>
+
+    <!-- NAVIGASI -->
+    <ul class="igna_menu">
+    <li><a href="#home" onclick="switchSection('home')">Home</a></li>
+    <li><a href="#about" onclick="switchSection('about')">About</a></li>
+    <li><a href="#services" onclick="switchSection('services')">Services</a></li>
+    <li><a href="#portfolio" onclick="switchSection('portfolio')">Menu</a></li>
+    <li><a href="#address" onclick="switchSection('address')">Alamat</a></li>
+    <li><a href="#blog" onclick="switchSection('blog')">Blog</a></li>
+    <li><a href="#contact" onclick="switchSection('contact')">Contact</a></li>
+    </ul>
+
+    <main class="igna_main_container">
+
+        <!-- 1. HOME -->
+        <section id="section-home" class="igna_content">
+        <h2>Halaman Utama</h2>
+        <p>Selamat datang di website resmi <strong>Warung Nasi Syabani</strong>. Tempat makan pilihan keluarga yang menyajikan aneka masakan.</p>
+        <div class="igna_img_box">
+        <img src="images/foto.jpeg" alt="Suasana Warung Nasi Syabani" class="igna_image">
+        <p class="igna_caption">Suasana di Warung Nasi Syabani.</p>
+        </div>
+        <p>Gunakan menu navigasi di atas untuk menjelajahi profil, layanan, daftar menu, hingga melakukan pemesanan langsung melalui formulir kontak kami.</p>
+        </section>
+
+        <!-- 2. ABOUT -->
+        <section id="section-about" class="igna_content igna_hidden">
+        <h2>Tentang Kami</h2>
+        <p><strong>Warung Nasi Syabani</strong> didirikan dengan kecintaan terhadap kuliner. Kami berkomitmen untuk selalu menggunakan bahan-bahan segar pilihan setiap hari tanpa bahan pengawet buatan.</p>
+        <p>Didukung oleh rempah-rempah asli, setiap hidangan disajikan hangat demi kepuasan para pelanggan setia kami.</p>
+        <img src="images/Foto pemilik warung.jpeg" alt="Makanan Tradisional" class="igna_image">
+        </section>
+
+        <!-- 3. SERVICES -->
+        <section id="section-services" class="igna_content igna_hidden">
+        <h2>Layanan Kami</h2>
+        <p>Kami menyediakan berbagai fasilitas dan layanan terbaik untuk kenyamanan Anda:</p>
+        <ul class="igna_list_styled">
+        <li><strong>Makan di Tempat:</strong> Tersedia area meja kursi serta pilihan lesehan yang bersih.</li>
+        <li><strong>Takeaway (Bungkus):</strong> Pesanan dikemas rapi dan higienis untuk dibawa pulang.</li>
+        <li><strong>Pemesanan Nasi Kotak:</strong> Menerima pesanan dalam jumlah besar untuk acara.</li>
+        </ul>
+        <img src="images/Foto Orang Sedang makan.jpeg" alt="Layanan Pemesanan" class="igna_image">
+        <p class="igna_caption">Suasana makan di Warung Nasi Syabani.</p>
+        </section>
+
+        <!-- 4. MENU -->
+        <section id="section-portfolio" class="igna_content igna_hidden">
+        <h2>Menu</h2>
+        <p>Berikut adalah daftar menu makanan, lauk pauk, pelengkap, dan minuman :</p>
+        <div id="menu-container" class="igna_grid_menu">
+        </div>
+        <div style="margin-top: 15px;">
+        <img src="images/Foto Makanan.jpeg" alt="Aneka Hidangan Lezat" class="igna_image">
+        </div>
+        </section>
+
+        <!-- 5. ADDRESS -->
+        <section id="section-address" class="igna_content igna_hidden">
+        <h2>Alamat & Lokasi</h2>
+        <p><strong>Alamat Lengkap:</strong> Jl. Maniis Situ Gede, Kota Tasikmalaya, Jawa Barat.</p>
+        <p><strong>Jam Operasional:</strong> Buka Setiap Hari (Senin s.d. Minggu) pukul 08.00 - 16.30 WIB.</p>
+         <img src="images/foto alamat.png" alt="Peta Lokasi" class="igna_image">
+        </section>
+
+        <!-- 6. BLOG -->
+        <section id="section-blog" class="igna_content igna_hidden">
+        <h2>Artikel & Info Kuliner</h2>
+         <article class="igna_article_box">
+        <h3>Masakan Tradisional berbahan dasar ikan dan salah satu hidangan klasik indonesia</h3>
+        <p>Masakan tradisional yang berbahan dasar ikan segar dan merupakan salah satu hidangan klasik khas indonesia.</p>
+        </article>
+       <img src="images/Foto ikan.jpeg" alt="Ikan Segar" class="igna_image">
+        </section>
+
+        <!-- 7. CONTACT -->
+        <section id="section-contact" class="igna_content igna_hidden">
+        <h2>Kontak & Pemesanan</h2>
+        <p>Silakan isi formulir di bawah ini untuk melakukan pemesanan makanan kepada pemilik warung.</p>  
+        <form id="igna_form" onsubmit="return validateForm()" class="igna_form_card">
+        <div class="igna_form_group">
+        <label>Nama Lengkap:</label>
+        <input type="text" id="igna_nama" name="nama" placeholder="Masukkan nama Anda..." required>
+        </div>
+        <div class="igna_form_group">
+        <label>Nomor Telepon / WhatsApp:</label>
+        <input type="text" id="igna_telepon" name="telepon" value="" required>
+        </div>
+        <div class="igna_form_group">
+        <label>Pesan / Menu yang Dipesan:</label>
+        <textarea id="igna_pesan" name="pesan" rows="3" placeholder="Tulis catatan atau menu pesanan Anda..." required></textarea>
+            </div>
+            <button type="submit" class="igna_submit_btn">Kirim Pesanan Sekarang</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <div id="igna_footer">
+        <p>&copy; 2026 Warung Nasi Syabani. All Rights Reserved.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
